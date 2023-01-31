@@ -436,9 +436,9 @@ BlogDoFT - DIP - https://www.blogdoft.com.br/2020/02/03/solid-de-verdade-depende
 
 ## Autor ##
 
-> Wesley Eloy  
-
-
-![Linkdin](https://github.com/wesloy/Portifolio_S.O.L.I.D/blob/main/lnk.png)  
-https://www.linkedin.com/in/wesley-eloy/
+> **Wesley Eloy**  
+> Bacharel em Administração  
+> Pós graduado em Tecnologias de aplicações Web  
+> Atuando como Desenvolvedor  
+> [Linkdin (wesley-eloy)](https://www.linkedin.com/in/wesley-eloy/)
 
