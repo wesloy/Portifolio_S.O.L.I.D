@@ -2,5 +2,5 @@
 public interface IAveNadadora : IAve
 {
     // ações específicas de algumas aves
-    public void Nadar() { }
+    void Nadar();
 }
