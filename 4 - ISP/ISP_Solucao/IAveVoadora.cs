@@ -2,5 +2,5 @@
 public interface IAveVoadora : IAve
 {
     // ações específicas de algumas aves
-    public void Voar() { }
+    void Voar();
 }
