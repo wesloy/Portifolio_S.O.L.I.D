@@ -2,6 +2,10 @@ public abstract class Veiculo
 {
     private readonly string modelo;
 
+    // Um único campo, na base: as subclasses leem o modelo
+    // pela propriedade protegida, sem redeclarar o campo.
+    protected string Modelo => modelo;
+
     public Veiculo(string modelo)
     {
         this.modelo = modelo;
